@@ -84,10 +84,11 @@ would reach a host the file never declared. The verdict is static, deterministic
 portable. It also says what it did not judge: a price it could not find, a path computed at run
 time, the answer a model will give.
 
-The language has 4 verbs, 18 providers, 30 builtin tools. `infer` asks a model from one of those
+The language has 4 verbs, 19 providers, 30 builtin tools. `infer` asks a model from one of those
 providers, `exec` runs a program, `invoke` calls a tool, and `agent` lets a model work in a loop.
-The specification's [`canon.yaml`](https://github.com/nika-open/nika-spec/blob/main/canon.yaml)
-holds these counts.
+The specification's
+[`canon.yaml`](https://github.com/nika-open/nika-spec/blob/a165fdddeb1f3ace628b95e410c3ef58b238546f/canon.yaml),
+at the revision Nika 0.129.0 implements, holds these counts.
 
 ## Repositories
 
